@@ -1,0 +1,106 @@
+.todoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 1000px;
+}
+
+.todoItem {
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  transition: border-color 0.2s ease;
+
+  &:hover {
+    border-color: #dee2e6;
+    background: #f8f9fa;
+  }
+
+  &.dragging {
+    opacity: 0.5;
+    border-style: dashed;
+    border-color: #4dabf7;
+    background: #f0f7ff;
+  }
+}
+
+.todoText {
+  flex: 1;
+  font-size: 16px;
+  color: #495057;
+
+  &.completed {
+    text-decoration: line-through;
+    color: #adb5bd;
+  }
+}
+
+.editInput {
+  flex: 1;
+  padding: 8px 12px;
+  border: 2px solid #4dabf7;
+  border-radius: 6px;
+  font-size: 16px;
+
+  &:focus {
+    outline: none;
+    border-color: #339af0;
+  }
+}
+
+.buttonsContainer {
+  display: flex;
+  gap: 8px;
+}
+
+.actionButton {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.editButton {
+  background: #ffd43b;
+  color: #495057;
+
+  &:hover {
+    background: #fab005;
+  }
+}
+
+.saveButton {
+  background: #40c057;
+  color: white;
+
+  &:hover {
+    background: #37b24d;
+  }
+}
+
+.toggleButton {
+  background: #4dabf7;
+  color: white;
+
+  &:hover {
+    background: #339af0;
+  }
+}
+
+.deleteButton {
+  background: #fa5252;
+  color: white;
+
+  &:hover {
+    background: #e03131;
+  }
+}

@@ -1,0 +1,61 @@
+.todoForm {
+  display: flex;
+  gap: 16px;
+  padding: 24px;
+  background: #f8f9fa;
+  width: 1000px;
+}
+
+.todoInput {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  background: white;
+  color: #495057;
+  font-size: 16px;
+  font-family: inherit;
+
+  &::placeholder {
+    color: #adb5bd;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: #4dabf7;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.25);
+  }
+
+  &:hover {
+    border-color: #adb5bd;
+  }
+}
+
+.submitButton {
+  padding: 14px 28px;
+  background: #40c057;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background: #37b24d;
+  }
+
+  &:active {
+    background: #2f9e44;
+  }
+
+  &:disabled {
+    background: #adb5bd;
+    cursor: not-allowed;
+
+    &:hover {
+      background: #adb5bd;
+    }
+  }
+}
