@@ -10,5 +10,5 @@ export const useSaveTodoLS = () => {
     if (savedTodos) {
       dispatch(loadTodos(JSON.parse(savedTodos)));
     }
-  }, []);
+  }, [dispatch]);
 };

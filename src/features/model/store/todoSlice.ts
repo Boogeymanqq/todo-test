@@ -32,6 +32,7 @@ const todoSlice = createSlice({
         if (todo.id === action.payload.id) {
           todo.text = action.payload.text;
         }
+        return todo;
       });
       localStorage.setItem('todos', JSON.stringify(state.todos));
     },

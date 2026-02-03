@@ -3,8 +3,8 @@ import { useAppDispatch } from 'app/redux/store';
 import { useTodoDnd } from 'features/model/hooks/useTodoDnd';
 import { editTodo, toggleTodo, deleteTodo } from 'features/model/store/todoSlice';
 import { useFiltersAndSort } from 'features/model/hooks/useFiltersAndSort';
-import styles from './TodoList.module.scss';
 import { useSaveTodoLS } from 'features/model/hooks/useSaveTodoLS';
+import styles from './TodoList.module.scss';
 
 export const TodoList: React.FC = () => {
   const [editTodoId, setEditTodoId] = React.useState<null | number>(null);
